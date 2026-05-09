@@ -30,6 +30,6 @@ students.forEach((student) => {
 
 const average=total/students.length;
 
-console.log("Summary Report:");
+console.log("\nSummary Report");
 console.log(`Total Students: ${students.length}`);
 console.log(`Average Mark: ${average.toFixed(2)}`);
